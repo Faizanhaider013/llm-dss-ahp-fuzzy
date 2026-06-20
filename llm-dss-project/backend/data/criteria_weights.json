@@ -1,0 +1,74 @@
+{
+  "criteria": [
+    {
+      "code": "C1",
+      "key": "reasoning",
+      "name": "Reasoning Ability",
+      "description": "Ability to perform logical reasoning, chain-of-thought analysis, and complex problem decomposition.",
+      "default_weight": 0.18
+    },
+    {
+      "code": "C2",
+      "key": "coding",
+      "name": "Coding Ability",
+      "description": "Proficiency in code generation, debugging, refactoring, and understanding multiple programming languages.",
+      "default_weight": 0.14
+    },
+    {
+      "code": "C3",
+      "key": "math",
+      "name": "Mathematical Accuracy",
+      "description": "Accuracy in mathematical computations, proofs, and quantitative reasoning tasks.",
+      "default_weight": 0.10
+    },
+    {
+      "code": "C4",
+      "key": "long_context",
+      "name": "Long Context Handling",
+      "description": "Ability to process and reason over large documents, extended conversations, and long input sequences.",
+      "default_weight": 0.12
+    },
+    {
+      "code": "C5",
+      "key": "cost_efficiency",
+      "name": "Cost Efficiency",
+      "description": "Cost-effectiveness of the model considering API pricing, self-hosting feasibility, and token economics.",
+      "default_weight": 0.10
+    },
+    {
+      "code": "C6",
+      "key": "speed",
+      "name": "Response Speed",
+      "description": "Latency and throughput performance including time-to-first-token and tokens-per-second.",
+      "default_weight": 0.08
+    },
+    {
+      "code": "C7",
+      "key": "privacy",
+      "name": "Privacy / Enterprise Suitability",
+      "description": "Data privacy guarantees, on-premise deployment options, compliance certifications, and enterprise readiness.",
+      "default_weight": 0.12
+    },
+    {
+      "code": "C8",
+      "key": "multimodal",
+      "name": "Multimodal Support",
+      "description": "Support for image, audio, video understanding and generation beyond text-only capabilities.",
+      "default_weight": 0.06
+    },
+    {
+      "code": "C9",
+      "key": "domain_knowledge",
+      "name": "Domain Knowledge",
+      "description": "Depth and breadth of knowledge across specialized domains such as medicine, law, finance, and science.",
+      "default_weight": 0.06
+    },
+    {
+      "code": "C10",
+      "key": "hallucination_resistance",
+      "name": "Hallucination Resistance",
+      "description": "Ability to avoid generating factually incorrect, fabricated, or misleading information.",
+      "default_weight": 0.04
+    }
+  ]
+}

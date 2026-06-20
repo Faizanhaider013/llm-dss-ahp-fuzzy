@@ -1,0 +1,112 @@
+{
+  "models": {
+    "GPT": {
+      "id": "A1",
+      "full_name": "OpenAI GPT-4o",
+      "type": "Proprietary",
+      "provider": "OpenAI",
+      "scores": {
+        "reasoning": 0.92,
+        "coding": 0.90,
+        "math": 0.88,
+        "long_context": 0.85,
+        "cost_efficiency": 0.55,
+        "speed": 0.78,
+        "privacy": 0.75,
+        "multimodal": 0.90,
+        "domain_knowledge": 0.88,
+        "hallucination_resistance": 0.82
+      }
+    },
+    "Claude": {
+      "id": "A2",
+      "full_name": "Anthropic Claude 3.5 Sonnet",
+      "type": "Proprietary",
+      "provider": "Anthropic",
+      "scores": {
+        "reasoning": 0.94,
+        "coding": 0.86,
+        "math": 0.84,
+        "long_context": 0.95,
+        "cost_efficiency": 0.60,
+        "speed": 0.76,
+        "privacy": 0.82,
+        "multimodal": 0.78,
+        "domain_knowledge": 0.86,
+        "hallucination_resistance": 0.88
+      }
+    },
+    "Gemini": {
+      "id": "A3",
+      "full_name": "Google Gemini 1.5 Pro",
+      "type": "Proprietary",
+      "provider": "Google",
+      "scores": {
+        "reasoning": 0.86,
+        "coding": 0.82,
+        "math": 0.84,
+        "long_context": 0.90,
+        "cost_efficiency": 0.72,
+        "speed": 0.85,
+        "privacy": 0.72,
+        "multimodal": 0.95,
+        "domain_knowledge": 0.82,
+        "hallucination_resistance": 0.78
+      }
+    },
+    "Llama": {
+      "id": "A4",
+      "full_name": "Meta Llama 3.1 70B",
+      "type": "Open Source",
+      "provider": "Meta",
+      "scores": {
+        "reasoning": 0.78,
+        "coding": 0.76,
+        "math": 0.72,
+        "long_context": 0.74,
+        "cost_efficiency": 0.90,
+        "speed": 0.80,
+        "privacy": 0.92,
+        "multimodal": 0.55,
+        "domain_knowledge": 0.72,
+        "hallucination_resistance": 0.70
+      }
+    },
+    "Mistral": {
+      "id": "A5",
+      "full_name": "Mistral Large 2",
+      "type": "Open Source",
+      "provider": "Mistral AI",
+      "scores": {
+        "reasoning": 0.76,
+        "coding": 0.78,
+        "math": 0.70,
+        "long_context": 0.72,
+        "cost_efficiency": 0.88,
+        "speed": 0.88,
+        "privacy": 0.86,
+        "multimodal": 0.50,
+        "domain_knowledge": 0.70,
+        "hallucination_resistance": 0.68
+      }
+    },
+    "Qwen": {
+      "id": "A6",
+      "full_name": "Alibaba Qwen 2.5 72B",
+      "type": "Open Source",
+      "provider": "Alibaba",
+      "scores": {
+        "reasoning": 0.80,
+        "coding": 0.84,
+        "math": 0.82,
+        "long_context": 0.80,
+        "cost_efficiency": 0.86,
+        "speed": 0.84,
+        "privacy": 0.82,
+        "multimodal": 0.70,
+        "domain_knowledge": 0.78,
+        "hallucination_resistance": 0.74
+      }
+    }
+  }
+}
